@@ -1,0 +1,30 @@
+$date
+	Mon Apr 01 22:53:55 2024
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module zero_extender_1bit_tb $end
+$var wire 1 ! out $end
+$var reg 1 " in $end
+$scope module ze1 $end
+$var wire 1 " in $end
+$var wire 1 ! out $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0"
+0!
+$end
+#1
+1!
+1"
+#2

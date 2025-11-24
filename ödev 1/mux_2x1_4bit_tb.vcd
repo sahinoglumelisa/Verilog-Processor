@@ -1,0 +1,451 @@
+$date
+	Sat Mar 30 23:05:08 2024
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module mux_2x1_4bit_tb $end
+$var wire 4 ! y [3:0] $end
+$var reg 4 " a [3:0] $end
+$var reg 4 # b [3:0] $end
+$var reg 1 $ s $end
+$var integer 32 % i [31:0] $end
+$scope module UUT $end
+$var wire 4 & a [3:0] $end
+$var wire 4 ' b [3:0] $end
+$var wire 1 $ s $end
+$var wire 4 ( y [3:0] $end
+$scope module mux1 $end
+$var wire 1 ) a $end
+$var wire 1 * b $end
+$var wire 1 + half1 $end
+$var wire 1 , half2 $end
+$var wire 1 $ s $end
+$var wire 1 - s_not $end
+$var wire 1 . y $end
+$upscope $end
+$scope module mux2 $end
+$var wire 1 / a $end
+$var wire 1 0 b $end
+$var wire 1 1 half1 $end
+$var wire 1 2 half2 $end
+$var wire 1 $ s $end
+$var wire 1 3 s_not $end
+$var wire 1 4 y $end
+$upscope $end
+$scope module mux3 $end
+$var wire 1 5 a $end
+$var wire 1 6 b $end
+$var wire 1 7 half1 $end
+$var wire 1 8 half2 $end
+$var wire 1 $ s $end
+$var wire 1 9 s_not $end
+$var wire 1 : y $end
+$upscope $end
+$scope module mux4 $end
+$var wire 1 ; a $end
+$var wire 1 < b $end
+$var wire 1 = half1 $end
+$var wire 1 > half2 $end
+$var wire 1 $ s $end
+$var wire 1 ? s_not $end
+$var wire 1 @ y $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+1@
+1?
+1>
+0=
+1<
+0;
+1:
+19
+18
+07
+16
+05
+14
+13
+12
+01
+10
+0/
+1.
+1-
+1,
+0+
+1*
+0)
+b1111 (
+b1111 '
+b0 &
+b0 %
+0$
+b1111 #
+b0 "
+b1111 !
+$end
+#10
+04
+0:
+b1 !
+b1 (
+0@
+02
+08
+0>
+0,
+0-
+1+
+03
+09
+0?
+0*
+1)
+1$
+b1110 #
+b1110 '
+b1 "
+b1 &
+b1 %
+#20
+1:
+b1101 !
+b1101 (
+1@
+18
+1>
+1,
+1-
+0+
+13
+19
+1?
+1*
+00
+0)
+1/
+0$
+b1101 #
+b1101 '
+b10 "
+b10 &
+b10 %
+#30
+0:
+0@
+b11 !
+b11 (
+14
+08
+0>
+0,
+0-
+1+
+03
+11
+09
+0?
+0*
+1)
+1$
+b1100 #
+b1100 '
+b11 "
+b11 &
+b11 %
+#40
+b1011 !
+b1011 (
+1@
+1>
+1,
+12
+1-
+0+
+13
+01
+19
+1?
+1*
+10
+06
+0)
+0/
+15
+0$
+b1011 #
+b1011 '
+b100 "
+b100 &
+b100 %
+#50
+04
+0@
+02
+b101 !
+b101 (
+1:
+0>
+0,
+0-
+1+
+03
+09
+17
+0?
+0*
+1)
+1$
+b1010 #
+b1010 '
+b101 "
+b101 &
+b101 %
+#60
+1@
+b1001 !
+b1001 (
+0:
+1>
+1,
+1-
+0+
+13
+19
+07
+1?
+1*
+00
+0)
+1/
+0$
+b1001 #
+b1001 '
+b110 "
+b110 &
+b110 %
+#70
+0@
+14
+b111 !
+b111 (
+1:
+0>
+0,
+0-
+1+
+03
+11
+09
+17
+0?
+0*
+1)
+1$
+b1000 #
+b1000 '
+b111 "
+b111 &
+b111 %
+#80
+1,
+12
+18
+1-
+0+
+13
+01
+19
+07
+1?
+1*
+10
+16
+0<
+0)
+0/
+05
+1;
+0$
+b111 #
+b111 '
+b1000 "
+b1000 &
+b1000 %
+#90
+04
+0:
+02
+08
+b1001 !
+b1001 (
+1@
+0,
+0-
+1+
+03
+09
+0?
+1=
+0*
+1)
+1$
+b110 #
+b110 '
+b1001 "
+b1001 &
+b1001 %
+#100
+1:
+18
+b101 !
+b101 (
+0@
+1,
+1-
+0+
+13
+19
+1?
+0=
+1*
+00
+0)
+1/
+0$
+b101 #
+b101 '
+b1010 "
+b1010 &
+b1010 %
+#110
+0:
+14
+08
+b1011 !
+b1011 (
+1@
+0,
+0-
+1+
+03
+11
+09
+0?
+1=
+0*
+1)
+1$
+b100 #
+b100 '
+b1011 "
+b1011 &
+b1011 %
+#120
+b11 !
+b11 (
+0@
+1,
+12
+1-
+0+
+13
+01
+19
+1?
+0=
+1*
+10
+06
+0)
+0/
+15
+0$
+b11 #
+b11 '
+b1100 "
+b1100 &
+b1100 %
+#130
+04
+02
+1:
+b1101 !
+b1101 (
+1@
+0,
+0-
+1+
+03
+09
+17
+0?
+1=
+0*
+1)
+1$
+b10 #
+b10 '
+b1101 "
+b1101 &
+b1101 %
+#140
+0:
+b1 !
+b1 (
+0@
+1,
+1-
+0+
+13
+19
+07
+1?
+0=
+1*
+00
+0)
+1/
+0$
+b1 #
+b1 '
+b1110 "
+b1110 &
+b1110 %
+#150
+14
+1:
+b1111 !
+b1111 (
+1@
+0,
+0-
+1+
+03
+11
+09
+17
+0?
+1=
+0*
+1)
+1$
+b0 #
+b0 '
+b1111 "
+b1111 &
+b1111 %
+#160
+b10000 %
+#170

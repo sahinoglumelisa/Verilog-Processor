@@ -1,0 +1,158 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+S_000001916abbe490 .scope module, "regfile_tb" "regfile_tb" 2 3;
+ .timescale 0 0;
+v000001916aab3870_0 .var "addr1", 4 0;
+v000001916aab2970_0 .var "addr2", 4 0;
+v000001916aab3370_0 .var "addr3", 4 0;
+v000001916aab3410_0 .var "clk", 0 0;
+v000001916aab34b0_0 .net "data1", 31 0, L_000001916aab3930;  1 drivers
+v000001916aab35f0_0 .net "data2", 31 0, L_000001916aab39a0;  1 drivers
+v000001916aab2e70_0 .var "data3", 31 0;
+v000001916aab2a10_0 .var "wr", 0 0;
+S_000001916abbe620 .scope module, "uut" "regfile" 2 14, 3 2 0, S_000001916abbe490;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "clk";
+    .port_info 1 /INPUT 1 "wr";
+    .port_info 2 /INPUT 5 "addr1";
+    .port_info 3 /INPUT 5 "addr2";
+    .port_info 4 /INPUT 5 "addr3";
+    .port_info 5 /OUTPUT 32 "data1";
+    .port_info 6 /OUTPUT 32 "data2";
+    .port_info 7 /INPUT 32 "data3";
+L_000001916aab3930 .functor BUFZ 32, L_000001916aab2bf0, C4<00000000000000000000000000000000>, C4<00000000000000000000000000000000>, C4<00000000000000000000000000000000>;
+L_000001916aab39a0 .functor BUFZ 32, L_000001916aab3550, C4<00000000000000000000000000000000>, C4<00000000000000000000000000000000>, C4<00000000000000000000000000000000>;
+v000001916abb6780_0 .net *"_ivl_0", 31 0, L_000001916aab2bf0;  1 drivers
+v000001916aaa8f00_0 .net *"_ivl_10", 6 0, L_000001916aab2c90;  1 drivers
+L_000001916ab0d8a0 .functor BUFT 1, C4<00>, C4<0>, C4<0>, C4<0>;
+v000001916aaa8fa0_0 .net *"_ivl_13", 1 0, L_000001916ab0d8a0;  1 drivers
+v000001916aaa9040_0 .net *"_ivl_2", 6 0, L_000001916aab3690;  1 drivers
+L_000001916ab0d858 .functor BUFT 1, C4<00>, C4<0>, C4<0>, C4<0>;
+v000001916aaa90e0_0 .net *"_ivl_5", 1 0, L_000001916ab0d858;  1 drivers
+v000001916aaa9180_0 .net *"_ivl_8", 31 0, L_000001916aab3550;  1 drivers
+v000001916abb6820_0 .net "addr1", 4 0, v000001916aab3870_0;  1 drivers
+v000001916abb68c0_0 .net "addr2", 4 0, v000001916aab2970_0;  1 drivers
+v000001916abb6960_0 .net "addr3", 4 0, v000001916aab3370_0;  1 drivers
+v000001916abb6a00_0 .net "clk", 0 0, v000001916aab3410_0;  1 drivers
+v000001916abb6aa0_0 .net "data1", 31 0, L_000001916aab3930;  alias, 1 drivers
+v000001916abb6b40_0 .net "data2", 31 0, L_000001916aab39a0;  alias, 1 drivers
+v000001916aab2ab0_0 .net "data3", 31 0, v000001916aab2e70_0;  1 drivers
+v000001916aab2b50_0 .var/i "i", 31 0;
+v000001916aab3190 .array "register", 0 31, 31 0;
+v000001916aab37d0_0 .net "wr", 0 0, v000001916aab2a10_0;  1 drivers
+E_000001916abbb950 .event posedge, v000001916abb6a00_0;
+L_000001916aab2bf0 .array/port v000001916aab3190, L_000001916aab3690;
+L_000001916aab3690 .concat [ 5 2 0 0], v000001916aab3870_0, L_000001916ab0d858;
+L_000001916aab3550 .array/port v000001916aab3190, L_000001916aab2c90;
+L_000001916aab2c90 .concat [ 5 2 0 0], v000001916aab2970_0, L_000001916ab0d8a0;
+    .scope S_000001916abbe620;
+T_0 ;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v000001916aab2b50_0, 0, 32;
+T_0.0 ;
+    %load/vec4 v000001916aab2b50_0;
+    %cmpi/s 32, 0, 32;
+    %jmp/0xz T_0.1, 5;
+    %pushi/vec4 0, 0, 32;
+    %ix/getv/s 4, v000001916aab2b50_0;
+    %store/vec4a v000001916aab3190, 4, 0;
+    %load/vec4 v000001916aab2b50_0;
+    %addi 1, 0, 32;
+    %store/vec4 v000001916aab2b50_0, 0, 32;
+    %jmp T_0.0;
+T_0.1 ;
+    %end;
+    .thread T_0;
+    .scope S_000001916abbe620;
+T_1 ;
+    %pushi/vec4 305419896, 0, 32;
+    %ix/load 4, 0, 0;
+    %flag_set/imm 4, 0;
+    %store/vec4a v000001916aab3190, 4, 0;
+    %end;
+    .thread T_1;
+    .scope S_000001916abbe620;
+T_2 ;
+    %pushi/vec4 2596069104, 0, 32;
+    %ix/load 4, 1, 0;
+    %flag_set/imm 4, 0;
+    %store/vec4a v000001916aab3190, 4, 0;
+    %end;
+    .thread T_2;
+    .scope S_000001916abbe620;
+T_3 ;
+    %pushi/vec4 4294967295, 0, 32;
+    %ix/load 4, 2, 0;
+    %flag_set/imm 4, 0;
+    %store/vec4a v000001916aab3190, 4, 0;
+    %end;
+    .thread T_3;
+    .scope S_000001916abbe620;
+T_4 ;
+    %pushi/vec4 1, 0, 32;
+    %ix/load 4, 3, 0;
+    %flag_set/imm 4, 0;
+    %store/vec4a v000001916aab3190, 4, 0;
+    %end;
+    .thread T_4;
+    .scope S_000001916abbe620;
+T_5 ;
+    %wait E_000001916abbb950;
+    %load/vec4 v000001916aab37d0_0;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_5.0, 8;
+    %load/vec4 v000001916aab2ab0_0;
+    %load/vec4 v000001916abb6960_0;
+    %pad/u 7;
+    %ix/vec4 3;
+    %ix/load 4, 0, 0; Constant delay
+    %assign/vec4/a/d v000001916aab3190, 0, 4;
+T_5.0 ;
+    %jmp T_5;
+    .thread T_5;
+    .scope S_000001916abbe490;
+T_6 ;
+    %delay 5, 0;
+    %load/vec4 v000001916aab3410_0;
+    %inv;
+    %store/vec4 v000001916aab3410_0, 0, 1;
+    %jmp T_6;
+    .thread T_6;
+    .scope S_000001916abbe490;
+T_7 ;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001916aab3410_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001916aab2a10_0, 0, 1;
+    %pushi/vec4 2, 0, 5;
+    %store/vec4 v000001916aab3870_0, 0, 5;
+    %pushi/vec4 3, 0, 5;
+    %store/vec4 v000001916aab2970_0, 0, 5;
+    %pushi/vec4 1, 0, 5;
+    %store/vec4 v000001916aab3370_0, 0, 5;
+    %pushi/vec4 2882400000, 0, 32;
+    %store/vec4 v000001916aab2e70_0, 0, 32;
+    %delay 20, 0;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001916aab2a10_0, 0, 1;
+    %delay 20, 0;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001916aab2a10_0, 0, 1;
+    %vpi_call 2 41 "$display", "Initial values: data1 = %h, data2 = %h, data3 = %h", v000001916aab34b0_0, v000001916aab35f0_0, v000001916aab2e70_0 {0 0 0};
+    %delay 100, 0;
+    %vpi_call 2 44 "$finish" {0 0 0};
+    %end;
+    .thread T_7;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "regfile_tb.v";
+    "./regfile.v";

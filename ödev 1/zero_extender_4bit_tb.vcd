@@ -1,0 +1,55 @@
+$date
+	Mon Apr 01 22:54:50 2024
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module zero_extender_4bit_tb $end
+$var wire 4 ! out [3:0] $end
+$var reg 1 " in $end
+$scope module ze1 $end
+$var wire 1 # a $end
+$var wire 1 " in $end
+$var wire 4 $ out [3:0] $end
+$scope module ze1 $end
+$var wire 1 " in $end
+$var wire 1 % out $end
+$upscope $end
+$scope module ze2 $end
+$var wire 1 # in $end
+$var wire 1 & out $end
+$upscope $end
+$scope module ze3 $end
+$var wire 1 # in $end
+$var wire 1 ' out $end
+$upscope $end
+$scope module ze4 $end
+$var wire 1 # in $end
+$var wire 1 ( out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0(
+0'
+0&
+0%
+b0 $
+0#
+0"
+b0 !
+$end
+#1
+b1 !
+b1 $
+1%
+1"
+#2

@@ -1,0 +1,252 @@
+$date
+	Mon Apr 01 23:00:03 2024
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module zero_extender_32bit_tb $end
+$var wire 32 ! out [31:0] $end
+$var reg 1 " in $end
+$scope module ze1 $end
+$var wire 1 # a $end
+$var wire 1 " in $end
+$var wire 32 $ out [31:0] $end
+$scope module ext0 $end
+$var wire 1 % a $end
+$var wire 1 " in $end
+$var wire 4 & out [3:0] $end
+$scope module ze1 $end
+$var wire 1 " in $end
+$var wire 1 ' out $end
+$upscope $end
+$scope module ze2 $end
+$var wire 1 % in $end
+$var wire 1 ( out $end
+$upscope $end
+$scope module ze3 $end
+$var wire 1 % in $end
+$var wire 1 ) out $end
+$upscope $end
+$scope module ze4 $end
+$var wire 1 % in $end
+$var wire 1 * out $end
+$upscope $end
+$upscope $end
+$scope module ext1 $end
+$var wire 1 + a $end
+$var wire 1 # in $end
+$var wire 4 , out [3:0] $end
+$scope module ze1 $end
+$var wire 1 # in $end
+$var wire 1 - out $end
+$upscope $end
+$scope module ze2 $end
+$var wire 1 + in $end
+$var wire 1 . out $end
+$upscope $end
+$scope module ze3 $end
+$var wire 1 + in $end
+$var wire 1 / out $end
+$upscope $end
+$scope module ze4 $end
+$var wire 1 + in $end
+$var wire 1 0 out $end
+$upscope $end
+$upscope $end
+$scope module ext2 $end
+$var wire 1 1 a $end
+$var wire 1 # in $end
+$var wire 4 2 out [3:0] $end
+$scope module ze1 $end
+$var wire 1 # in $end
+$var wire 1 3 out $end
+$upscope $end
+$scope module ze2 $end
+$var wire 1 1 in $end
+$var wire 1 4 out $end
+$upscope $end
+$scope module ze3 $end
+$var wire 1 1 in $end
+$var wire 1 5 out $end
+$upscope $end
+$scope module ze4 $end
+$var wire 1 1 in $end
+$var wire 1 6 out $end
+$upscope $end
+$upscope $end
+$scope module ext3 $end
+$var wire 1 7 a $end
+$var wire 1 # in $end
+$var wire 4 8 out [3:0] $end
+$scope module ze1 $end
+$var wire 1 # in $end
+$var wire 1 9 out $end
+$upscope $end
+$scope module ze2 $end
+$var wire 1 7 in $end
+$var wire 1 : out $end
+$upscope $end
+$scope module ze3 $end
+$var wire 1 7 in $end
+$var wire 1 ; out $end
+$upscope $end
+$scope module ze4 $end
+$var wire 1 7 in $end
+$var wire 1 < out $end
+$upscope $end
+$upscope $end
+$scope module ext4 $end
+$var wire 1 = a $end
+$var wire 1 # in $end
+$var wire 4 > out [3:0] $end
+$scope module ze1 $end
+$var wire 1 # in $end
+$var wire 1 ? out $end
+$upscope $end
+$scope module ze2 $end
+$var wire 1 = in $end
+$var wire 1 @ out $end
+$upscope $end
+$scope module ze3 $end
+$var wire 1 = in $end
+$var wire 1 A out $end
+$upscope $end
+$scope module ze4 $end
+$var wire 1 = in $end
+$var wire 1 B out $end
+$upscope $end
+$upscope $end
+$scope module ext5 $end
+$var wire 1 C a $end
+$var wire 1 # in $end
+$var wire 4 D out [3:0] $end
+$scope module ze1 $end
+$var wire 1 # in $end
+$var wire 1 E out $end
+$upscope $end
+$scope module ze2 $end
+$var wire 1 C in $end
+$var wire 1 F out $end
+$upscope $end
+$scope module ze3 $end
+$var wire 1 C in $end
+$var wire 1 G out $end
+$upscope $end
+$scope module ze4 $end
+$var wire 1 C in $end
+$var wire 1 H out $end
+$upscope $end
+$upscope $end
+$scope module ext6 $end
+$var wire 1 I a $end
+$var wire 1 # in $end
+$var wire 4 J out [3:0] $end
+$scope module ze1 $end
+$var wire 1 # in $end
+$var wire 1 K out $end
+$upscope $end
+$scope module ze2 $end
+$var wire 1 I in $end
+$var wire 1 L out $end
+$upscope $end
+$scope module ze3 $end
+$var wire 1 I in $end
+$var wire 1 M out $end
+$upscope $end
+$scope module ze4 $end
+$var wire 1 I in $end
+$var wire 1 N out $end
+$upscope $end
+$upscope $end
+$scope module ext7 $end
+$var wire 1 O a $end
+$var wire 1 # in $end
+$var wire 4 P out [3:0] $end
+$scope module ze1 $end
+$var wire 1 # in $end
+$var wire 1 Q out $end
+$upscope $end
+$scope module ze2 $end
+$var wire 1 O in $end
+$var wire 1 R out $end
+$upscope $end
+$scope module ze3 $end
+$var wire 1 O in $end
+$var wire 1 S out $end
+$upscope $end
+$scope module ze4 $end
+$var wire 1 O in $end
+$var wire 1 T out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0T
+0S
+0R
+0Q
+b0 P
+0O
+0N
+0M
+0L
+0K
+b0 J
+0I
+0H
+0G
+0F
+0E
+b0 D
+0C
+0B
+0A
+0@
+0?
+b0 >
+0=
+0<
+0;
+0:
+09
+b0 8
+07
+06
+05
+04
+03
+b0 2
+01
+00
+0/
+0.
+0-
+b0 ,
+0+
+0*
+0)
+0(
+1'
+b1 &
+0%
+b1 $
+0#
+1"
+b1 !
+$end
+#1
+b0 !
+b0 $
+b0 &
+0'
+0"
+#2
